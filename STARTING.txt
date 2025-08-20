@@ -1,0 +1,2 @@
+FOR API: node server/index.mjs
+For UI: npm start
